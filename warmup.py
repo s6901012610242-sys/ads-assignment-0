@@ -1,12 +1,3 @@
-numbers = []
-run = True
-while run:
-    number = input("Enter a number : ")
-    if number == "":
-        run = False
-    else:
-        numbers.append(int(number))
-
 def sum_even(numbers) :
     """Return the sum of all even integers in the list.
     Return 0 if the list is empty or has no even numbers.
