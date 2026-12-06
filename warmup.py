@@ -1,10 +1,29 @@
-def sum_even(numbers: list) -> int:
+numbers = []
+run = True
+while run:
+    number = input("Enter a number : ")
+    if number == "":
+        run = False
+    else:
+        numbers.append(int(number))
+
+def sum_even(numbers) :
     """Return the sum of all even integers in the list.
     Return 0 if the list is empty or has no even numbers.
     """
     # TODO (Commit 2): Implement this function
-    pass
-
+    Sum = 0
+    checking = True
+    while checking:
+        if len(numbers) == 0:
+            return 0
+        index = 0
+        while index < len(numbers):
+            if numbers[index] % 2 == 0:
+                Sum += numbers[index]
+            index += 1
+        checking = False
+    return Sum
 
 class BankAccount:
     """A simple bank account class."""
